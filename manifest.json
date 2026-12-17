@@ -1,0 +1,28 @@
+{
+  "engine": {
+    "version": "20261217-f10903e",
+    "adapter": 1,
+    "notes": "Upstream 36f5a94, build 20261217-f10903e",
+    "commit": "f10903ecedfc9079dc44913b647f2cfd0dfb0042",
+    "upstream_commit": "36f5a94f7d96c215570a8f30b7c681405b57c2bd",
+    "date": "2026-12-17T10:06:05Z",
+    "platforms": {
+      "win-x64": {
+        "url": "https://github.com/LudiCrowsTech/quadwild-bimdf/releases/download/lct-20261217-f10903e/ariadne-engine-win-x64.zip",
+        "sha256": "1857eede4289d4058045f30fc3c3558f9f202aa3ccc79d3170b0e01c0838bebd"
+      },
+      "linux-x64": {
+        "url": "https://github.com/LudiCrowsTech/quadwild-bimdf/releases/download/lct-20261217-f10903e/ariadne-engine-linux-x64.zip",
+        "sha256": "6c3609c27342923c3bd0873713e3e5fed01d2698f68ef220e42e33c609790203"
+      },
+      "macos-arm64": {
+        "url": "https://github.com/LudiCrowsTech/quadwild-bimdf/releases/download/lct-20261026-3b86aa0/ariadne-engine-macos-universal.zip",
+        "sha256": "4912b7b3cf88e9db0e463341ca5f0e775816f56811d0bc6da27cde7d54a287fe"
+      },
+      "macos-x64": {
+        "url": "https://github.com/LudiCrowsTech/quadwild-bimdf/releases/download/lct-20261026-3b86aa0/ariadne-engine-macos-universal.zip",
+        "sha256": "4912b7b3cf88e9db0e463341ca5f0e775816f56811d0bc6da27cde7d54a287fe"
+      }
+    }
+  }
+}
